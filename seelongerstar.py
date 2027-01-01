@@ -117,7 +117,8 @@ def put_back(scope, page, old):
             left.append(f"{name} {number}")
     try:
         scope.call("set_page", [page])
-        shell(scope, f"pkill -f {ON_SCOPE}; rm -f {ON_SCOPE} {ANSWER}")
+        shell(scope, "pkill -f '[s]low_clock'")  # the brackets keep it from finding itself
+        shell(scope, f"rm -f {ON_SCOPE} {ANSWER}")
     except Exception:
         left.append(f"page {page}")
     return left
