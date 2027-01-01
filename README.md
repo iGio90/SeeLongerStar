@@ -2,7 +2,7 @@
 
 **Single frames of 180, 240 and 300 seconds with a ZWO Seestar S50 Pro.** The app stops at 60 s, and at 120 s with its hidden switch. The sensor can do more.
 
-Experimental. Tried on one telescope: an S50 Pro with firmware 10.03. At your own risk, on your own telescope. Not affiliated with ZWO.
+Made for and tried on an S50 Pro with firmware 10.03. At your own risk, on your own telescope. Not affiliated with ZWO.
 
 > **It does not guide, and at these lengths you will most likely want guiding.** The gears of the S50 Pros we measured swing the picture by 3 to 14 arcseconds, over and over, in about 16 minutes, and any error in the polar alignment adds a steady drift. On our telescope that turned the stars of 300 s frames into short lines.
 > Guiding for the Seestar is what **[SeeBetterStar](https://github.com/iGio90/SeeBetterStar)** is about.
