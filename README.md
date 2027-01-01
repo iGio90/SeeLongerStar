@@ -32,7 +32,7 @@ We took 27 such frames in the night of 29 to 30 December 2026, 15 of them in a r
 
 - **Little, for most people.** For the same total time, 300 s frames went 0.00 to 0.09 magnitudes deeper than 120 s frames, calculated for the skies we recorded. It pays most with narrow filters under a dark sky.
 - **A bad frame costs five minutes** instead of two.
-- **Bright stars clip lower.** At the slower clock, burnt-out stars stop at about 45,900 (180 s) and 41,600 (300 s) instead of 65,520. Tell your stacking program, or their colour goes wrong.
+- **Very bright stars clip lower.** At the slower clock the cores of strongly overexposed stars read a flat value of about 41,000 to 46,000 instead of 65,520. A program that looks for 65,520 misses them, and their colour goes wrong.
 - **Take darks of the same length.** Warm pixels grow with the time. Do it in a dark place: the closed arm lets light in, and a 300 s "dark" in a room by day comes out completely white.
 - **No live stacking.** These are single pictures. You stack them yourself.
 
